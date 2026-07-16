@@ -1,22 +1,16 @@
-import { Link } from "react-router-dom";
+import Navbar from "../components/Navbar";
+import Hero from "../components/Hero";
+import Features from "../components/Features";
+import Footer from "../components/Footer";
 
 function Home() {
   return (
-    <div>
-      <h1>🌱 Smart Agriculture Management System</h1>
-
-      <p>Welcome to our Final Year Project</p>
-
-      <Link to="/login">
-        <button>Login</button>
-      </Link>
-
-      <br /><br />
-
-      <Link to="/register">
-        <button>Register</button>
-      </Link>
-    </div>
+    <>
+      <Navbar />
+      <Hero />
+      <Features />
+      <Footer />
+    </>
   );
 }
 
